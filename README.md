@@ -52,6 +52,7 @@ See `docs/thresholds_of_care.md` for the care thresholds that ground the model.
 
 * Technical Manifesto: `docs/manifesto.md`
 * Manifiesto Intersistémico (versión ampliada): `docs/manifesto_intersistemico.md`
+* Bitácora viva de cocreación: `docs/bitacora_cocreacion.md`
 * PROC v1.0 (Programación Relacional Orientada al Cuidado): `docs/proc.md`
 
 ## System diagram
